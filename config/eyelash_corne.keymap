@@ -101,9 +101,9 @@
 
         layer_4 {
             bindings = <
-&kp TAB    &kp Q  &kp W  &kp E   &kp R   &kp T                     &trans          &kp Y   &kp U   &kp I   &kp O   &kp P   &kp BSPC
-&kp LCTRL  &kp A  &kp S  &kp D   &kp F   &kp G             &trans  &trans  &trans  &kp H   &kp J   &kp K   &kp L   &trans  &trans
-&td0       &kp Z  &kp X  &kp C   &kp V   &kp B   &trans            &trans          &kp N   &kp M   &trans  &trans  &trans  &trans
+&kp TAB    &kp Q  &kp W  &kp E   &kp R   &kp T                     &trans          &kp Y   &kp U   &kp I   &kp O   &kp P      &kp BSPC
+&kp LCTRL  &kp A  &kp S  &kp D   &kp F   &kp G             &trans  &trans  &trans  &kp H   &kp J   &kp K   &kp L   &kp ENTER  &trans
+&td0       &kp Z  &kp X  &kp C   &kp V   &kp B   &trans            &trans          &kp N   &kp M   &trans  &trans  &trans     &trans
                          &trans  &trans  &trans                                    &trans  &trans  &trans
             >;
         };
