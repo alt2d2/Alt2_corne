@@ -116,5 +116,14 @@
                            &trans  &trans  &trans                                    &trans  &trans  &trans
             >;
         };
+
+        layer_6 {
+            bindings = <
+&kp  &kp  &kp  &kp  &kp  &kp              &kp       &kp             &kp              &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9  &kp
+&kp  &kp  &kp  &kp  &kp  &kp         &kp  &kp  &kp  &kp UP_ARROW    &kp RIGHT_ARROW  &kp KP_NUMBER_4  &kp KP_NUMBER_5  &kp KP_NUMBER_6  &kp
+&kp  &kp  &kp  &kp  &kp  &kp  &kp         &kp       &kp LEFT_ARROW  &kp DOWN_ARROW   &kp KP_N1        &kp KP_NUMBER_2  &kp KP_NUMBER_3  &kp
+               &kp  &kp  &kp                        &kp             &kp              &kp
+            >;
+        };
     };
 };
