@@ -123,7 +123,7 @@
 
         FUN {
             bindings = <
-&kp TAB    &kp F1   &kp F2   &kp F3               &kp F4     &kp F5                       &trans          &trans     &kp KP_NUMLOCK  &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9  &kp DELETE
+&kp TAB    &kp F1   &kp F2   &kp F3               &kp F4     &kp F5                       &trans          &kp PSCRN  &kp KP_NUMLOCK  &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9  &kp DELETE
 &kp LCTRL  &kp F6   &kp F7   &kp F8               &kp F9     &kp F10              &trans  &trans  &trans  &kp HOME   &kp PG_UP       &kp KP_NUMBER_4  &kp KP_NUMBER_5  &kp KP_NUMBER_6  &kp ENTER
 &td0       &kp F11  &kp F12  &kp F13              &kp F14    &kp F15    &trans            &trans          &kp PG_DN  &kp DOWN_ARROW  &kp KP_N1        &kp KP_NUMBER_2  &kp KP_NUMBER_3  &kp RSHFT
                              &mt LEFT_ALT ESCAPE  &mkp MCLK  &mkp RCLK                                    &kp LGUI   &kp SPACE       &kp KP_NUMBER_0
