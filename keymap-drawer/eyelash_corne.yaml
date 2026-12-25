@@ -441,6 +441,55 @@ layers:
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
+  GTAV:
+  - F4
+  - $$mdi:keyboard-tab$$
+  - Q
+  - W
+  - E
+  - R
+  - {t: '$$mdi:transfer$$', type: trans}
+  - F12
+  - KP NUMLOCK
+  - KP 7
+  - KP 8
+  - KP 9
+  - {t: '$$mdi:backspace$$', type: backspace}
+  - G
+  - H
+  - A
+  - S
+  - D
+  - F
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:transfer$$', type: trans}
+  - $$mdi:arrow-up-bold$$
+  - $$mdi:arrow-right-bold$$
+  - KP 4
+  - KP 5
+  - KP 6
+  - {t: '$$mdi:keyboard-return$$', type: enter}
+  - {t: '$$mdi:transfer$$', type: trans}
+  - KP 0
+  - Z
+  - X
+  - C
+  - V
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:transfer$$', type: trans}
+  - $$mdi:arrow-left-bold$$
+  - $$mdi:arrow-down-bold$$
+  - G
+  - KP 2
+  - KP 3
+  - SHFT
+  - {t: '$$mdi:keyboard-esc$$', h: '$$mdi:apple-keyboard-option$$'}
+  - $$mdi:keyboard-space$$
+  - $$mdi:apple-keyboard-control$$
+  - LEFT WIN
+  - $$mdi:keyboard-space$$
+  - SHFT
 combos:
 - p: [1, 15, 29]
   k: '&soft_off'
