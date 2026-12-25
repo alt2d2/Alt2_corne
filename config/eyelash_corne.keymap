@@ -145,5 +145,14 @@
                                                                     &trans           &trans           &trans                                                   &trans      &trans      &trans
             >;
         };
+
+        GTAV {
+            bindings = <
+&kp F4  &kp TAB    &kp Q  &kp W                &kp E      &kp R                        &trans          &kp F12       &kp KP_NUMLOCK  &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9  &kp BSPC
+&kp G   &kp H      &kp A  &kp S                &kp D      &kp F                &trans  &trans  &trans  &kp UP        &kp RIGHT       &kp KP_NUMBER_4  &kp KP_NUMBER_5  &kp KP_NUMBER_6  &kp ENTER
+&trans  &kp KP_N0  &kp Z  &kp X                &kp C      &kp V      &trans            &trans          &kp LEFT      &kp DOWN        &kp G            &kp KP_NUMBER_2  &kp KP_NUMBER_3  &kp SHFT
+                          &mt LEFT_ALT ESCAPE  &kp SPACE  &kp LCTRL                                    &kp LEFT_WIN  &kp SPACE       &kp SHFT
+            >;
+        };
     };
 };
