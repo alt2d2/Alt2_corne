@@ -112,18 +112,20 @@
 
         SYM {
             bindings = <
-&kp GRAVE  &kp N1  &kp N2  &kp N3  &kp N4     &kp N5                       &trans          &trans    &trans     &trans     &kp LBKT  &kp RBKT  &kp DELETE
-&kp LCTRL  &kp N6  &kp N7  &kp N8  &kp N9     &kp N0               &trans  &trans  &trans  &kp UP    &kp RIGHT  &trans     &kp SEMI  &kp APOS  &kp BSLH
-&td0       &trans  &trans  &trans  &kp MINUS  &kp EQUAL  &trans            &trans          &kp LEFT  &kp DOWN   &kp COMMA  &kp DOT   &kp FSLH  &kp RSHFT
-                           &trans  &trans     &trans                                       &trans    &trans     &trans
+&kp GRAVE  &kp N1  &kp N2  &kp N3               &kp N4     &kp N5                           &trans          &trans    &trans     &trans          &kp LBKT  &kp RBKT  &kp DELETE
+&kp LCTRL  &kp N6  &kp N7  &kp N8               &kp N9     &kp N0                   &trans  &trans  &trans  &kp UP    &kp RIGHT  &trans          &kp SEMI  &kp APOS  &kp BSLH
+&td0       &trans  &trans  &trans               &kp MINUS  &kp EQUAL  &kp K_MUTE            &trans          &kp LEFT  &kp DOWN   &kp COMMA       &kp DOT   &kp FSLH  &kp RSHFT
+                           &mt LEFT_ALT ESCAPE  &kp SPACE  &trans                                           &kp LGUI  &kp SPACE  &kp LANGUAGE_2
             >;
+
+            sensor-bindings = <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
         };
 
         FUN {
             bindings = <
 &kp TAB    &kp F1   &kp F2   &kp F3               &kp F4     &kp F5                       &trans          &trans     &kp KP_NUMLOCK  &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9  &kp DELETE
 &kp LCTRL  &kp F6   &kp F7   &kp F8               &kp F9     &kp F10              &trans  &trans  &trans  &kp HOME   &kp PG_UP       &kp KP_NUMBER_4  &kp KP_NUMBER_5  &kp KP_NUMBER_6  &kp ENTER
-&td0       &kp F11  &kp F12  &kp F13              &kp F14    &kp F15    &trans            &trans          &kp PG_DN  &kp DOWN_ARROW  &kp KP_N1        &kp KP_NUMBER_2  &kp KP_NUMBER_3  &kp KP_NUMBER_0
+&td0       &kp F11  &kp F12  &kp F13              &kp F14    &kp F15    &trans            &trans          &kp PG_DN  &kp DOWN_ARROW  &kp KP_N1        &kp KP_NUMBER_2  &kp KP_NUMBER_3  &kp RSHFT
                              &mt LEFT_ALT ESCAPE  &mkp MCLK  &mkp RCLK                                    &kp LGUI   &kp SPACE       &kp KP_NUMBER_0
             >;
         };
