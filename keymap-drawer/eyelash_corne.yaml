@@ -7,7 +7,7 @@ layers:
   - E
   - R
   - T
-  - $$mdi:arrow-up-bold$$
+  - {t: GTAV, h: toggle}
   - Y
   - U
   - I
@@ -20,7 +20,7 @@ layers:
   - D
   - F
   - G
-  - $$mdi:arrow-left-bold$$
+  - {t: FUN, h: toggle}
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: CNF, h: toggle}
   - H
@@ -442,8 +442,8 @@ layers:
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
   GTAV:
-  - F4
   - $$mdi:keyboard-tab$$
+  - F4
   - Q
   - W
   - E
@@ -455,8 +455,8 @@ layers:
   - KP 8
   - KP 9
   - {t: '$$mdi:backspace$$', type: backspace}
-  - G
-  - H
+  - $$mdi:apple-keyboard-control$$
+  - '&td0'
   - A
   - S
   - D
@@ -470,8 +470,8 @@ layers:
   - KP 5
   - KP 6
   - {t: '$$mdi:keyboard-return$$', type: enter}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - KP 0
+  - G
+  - H
   - Z
   - X
   - C
@@ -483,13 +483,13 @@ layers:
   - G
   - KP 2
   - KP 3
-  - SHFT
+  - $$mdi:apple-keyboard-shift$$
   - {t: '$$mdi:keyboard-esc$$', h: '$$mdi:apple-keyboard-option$$'}
   - $$mdi:keyboard-space$$
   - $$mdi:apple-keyboard-control$$
   - LEFT WIN
   - $$mdi:keyboard-space$$
-  - SHFT
+  - $$mdi:apple-keyboard-control$$
 combos:
 - p: [1, 15, 29]
   k: '&soft_off'
