@@ -38,6 +38,15 @@
             #sensor-binding-cells = <0>;
             tap-ms = <0>;
         };
+
+        new_behavior: new_behavior {
+            compatible = "zmk,behavior-sensor-rotate";
+            label = "NEW_BEHAVIOR";
+            #sensor-binding-cells = <0>;
+            bindings = <&tog 6>, <&to 0>;
+
+            tap-ms = <10>;
+        };
     };
 
     combos {
@@ -54,13 +63,13 @@
 
         MAIN {
             bindings = <
-&kp TAB           &kp Q  &kp W  &kp E         &kp R      &kp T                     &tog 5          &kp Y     &kp U      &kp I     &kp O   &kp P   &kp BACKSPACE
+&kp TAB           &kp Q  &kp W  &kp E         &kp R      &kp T                     &tog 4          &kp Y     &kp U      &kp I     &kp O   &kp P   &kp BACKSPACE
 &sk LEFT_CONTROL  &kp A  &kp S  &kp D         &kp F      &kp G             &tog 2  &to 0   &tog 3  &kp H     &kp J      &kp K     &kp L   &trans  &kp ENTER
 &td0              &kp Z  &kp X  &kp C         &kp V      &kp B   &trans            &tog 2          &kp N     &kp M      &trans    &trans  &trans  &trans
                                 &mt LALT ESC  &kp SPACE  &tog 1                                    &kp LGUI  &kp SPACE  &kp RALT
             >;
 
-            sensor-bindings = <&inc_dec_kp ESCAPE DEL>;
+            sensor-bindings = <&new_behavior>;
         };
 
         SYM {
@@ -68,7 +77,7 @@
 &kp GRAVE  &kp N1  &kp N2  &kp N3  &kp N4     &kp N5                           &trans          &none     &none      &none           &kp LBKT  &kp RBKT  &kp DELETE
 &trans     &kp N6  &kp N7  &kp N8  &kp N9     &kp N0                   &trans  &trans  &trans  &kp UP    &kp RIGHT  &none           &kp SEMI  &kp APOS  &kp BSLH
 &trans     &none   &none   &none   &kp MINUS  &kp EQUAL  &kp C_MUTE            &trans          &kp LEFT  &kp DOWN   &kp COMMA       &kp DOT   &kp FSLH  &kp RSHFT
-                           &trans  &kp SPACE  &trans                                           &trans    &trans     &kp LANGUAGE_2
+                           &trans  &trans     &trans                                           &trans    &trans     &kp LANGUAGE_2
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
@@ -92,15 +101,6 @@
             >;
         };
 
-        onlyFn {
-            bindings = <
-&trans  &kp F1   &kp F2   &kp F3   &kp F4   &kp F5                     &trans          &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &kp F6   &kp F7   &kp F8   &kp F9   &kp F10            &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &kp F11  &kp F12  &kp F13  &kp F14  &kp F15  &trans            &trans          &trans  &trans  &trans  &trans  &trans  &kp PG_UP
-                          &trans   &trans   &trans                                     &trans  &trans  &trans
-            >;
-        };
-
         GTAV {
             bindings = <
 &kp TAB    &kp F4  &kp Q  &kp W                &kp E      &kp R                        &trans          &kp F12       &kp KP_NUMLOCK  &kp KP_NUMBER_7    &kp KP_NUMBER_8  &kp KP_NUMBER_9  &kp BSPC
@@ -110,6 +110,33 @@
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
+        };
+
+        onlyFn {
+            bindings = <
+&trans  &kp F1   &kp F2   &kp F3   &kp F4   &kp F5                     &trans          &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &kp F6   &kp F7   &kp F8   &kp F9   &kp F10            &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &kp F11  &kp F12  &kp F13  &kp F14  &kp F15  &trans            &trans          &trans  &trans  &trans  &trans  &trans  &kp PG_UP
+                          &trans   &trans   &trans                                     &trans  &trans  &trans
+            >;
+        };
+
+        onlyKp {
+            bindings = <
+&trans  &trans  &trans  &trans  &trans  &trans                    &trans          &kp PSCRN  &kp PAUSE_BREAK  &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9  &kp DELETE
+&trans  &trans  &trans  &trans  &trans  &trans            &trans  &trans  &trans  &kp HOME   &kp PG_UP        &kp KP_NUMBER_4  &kp KP_NUMBER_5  &kp KP_NUMBER_6  &kp KP_NUMLOCK
+&trans  &trans  &trans  &trans  &trans  &trans  &trans            &trans          &kp PG_DN  &kp END          &kp KP_N1        &kp KP_NUMBER_2  &kp KP_NUMBER_3  &kp RSHFT
+                        &trans  &trans  &trans                                    &trans     &trans           &kp KP_NUMBER_0
+            >;
+        };
+    };
+
+    conditional_layers {
+        compatible = "zmk,conditional-layers";
+
+        Fn_Kp {
+            if-layers = <1 6>;
+            then-layer = <5>;
         };
     };
 };
