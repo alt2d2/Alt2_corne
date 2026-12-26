@@ -63,10 +63,10 @@
 
         MAIN {
             bindings = <
-&kp TAB           &kp Q  &kp W  &kp E         &kp R      &kp T                       &tog 4          &kp Y     &kp U      &kp I          &kp O   &kp P   &kp BACKSPACE
-&sk LEFT_CONTROL  &kp A  &kp S  &kp D         &kp F      &kp G               &tog 2  &to 0   &tog 3  &kp H     &kp J      &kp K          &kp L   &trans  &kp ENTER
-&td0              &kp Z  &kp X  &kp C         &kp V      &kp B   &kp RALT            &tog 6          &kp N     &kp M      &trans         &trans  &trans  &kp RSHFT
-                                &mt LALT ESC  &kp SPACE  &tog 1                                      &kp LGUI  &kp SPACE  &kp RIGHT_ALT
+&kp TAB           &kp Q  &kp W  &kp E         &kp R      &kp T                             &kp C_VOL_UP              &kp Y     &kp U      &kp I          &kp O    &kp P    &kp BACKSPACE
+&sk LEFT_CONTROL  &kp A  &kp S  &kp D         &kp F      &kp G             &kp C_PREVIOUS  &to 0         &kp C_NEXT  &kp H     &kp J      &kp K          &kp L    &kp F19  &kp ENTER
+&td0              &kp Z  &kp X  &kp C         &kp V      &kp B   &tog 6                    &kp C_VOL_DN              &kp N     &kp M      &kp F16        &kp F17  &kp F18  &kp RSHFT
+                                &mt LALT ESC  &kp SPACE  &tog 1                                                      &kp LGUI  &kp SPACE  &kp RIGHT_ALT
             >;
 
             sensor-bindings = <&new_behavior>;
@@ -93,8 +93,8 @@
         Set {
             bindings = <
 &rgb_ug RGB_TOG  &trans           &trans           &trans           &bootloader      &sys_reset                         &trans          &sys_reset    &bootloader  &kp INSERT  &trans  &bl BL_INC  &bl BL_TOG
-&trans           &rgb_ug RGB_HUI  &rgb_ug RGB_SAI  &rgb_ug RGB_BRI  &rgb_ug RGB_SPI  &rgb_ug RGB_EFF            &trans  &trans  &trans  &out OUT_TOG  &bt BT_NXT   &trans      &trans  &bl BL_DEC  &bl BL_CYCLE
-&trans           &rgb_ug RGB_HUD  &rgb_ug RGB_SAD  &rgb_ug RGB_BRD  &rgb_ug RGB_SPD  &rgb_ug RGB_EFR  &trans            &trans          &bt BT_PRV    &bt BT_CLR   &trans      &trans  &trans      &trans
+&trans           &rgb_ug RGB_HUI  &rgb_ug RGB_SAI  &rgb_ug RGB_BRI  &rgb_ug RGB_SPI  &rgb_ug RGB_EFF            &trans  &trans  &trans  &out OUT_TOG  &bt BT_NXT   &to 4       &trans  &bl BL_DEC  &bl BL_CYCLE
+&trans           &rgb_ug RGB_HUD  &rgb_ug RGB_SAD  &rgb_ug RGB_BRD  &rgb_ug RGB_SPD  &rgb_ug RGB_EFR  &trans            &trans          &bt BT_PRV    &bt BT_CLR   &to 1       &to 2   &to 3       &trans
                                                    &trans           &trans           &trans                                             &trans        &trans       &trans
             >;
         };
@@ -106,15 +106,13 @@
 &kp G      &kp H   &kp Z  &kp X                &kp C      &kp V      &trans            &trans          &kp LEFT      &kp DOWN        &kp G              &kp KP_NUMBER_2  &kp KP_NUMBER_3  &kp RIGHT_SHIFT
                           &mt LEFT_ALT ESCAPE  &kp SPACE  &kp LCTRL                                    &kp LEFT_WIN  &kp SPACE       &kp RIGHT_CONTROL
             >;
-
-            sensor-bindings = <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
         };
 
         onlyFn {
             bindings = <
 &trans  &kp F1   &kp F2   &kp F3   &kp F4   &kp F5                     &trans          &trans  &trans  &trans  &trans  &trans  &trans
 &trans  &kp F6   &kp F7   &kp F8   &kp F9   &kp F10            &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &kp F11  &kp F12  &kp F13  &kp F14  &kp F15  &trans            &trans          &trans  &trans  &trans  &trans  &trans  &kp PG_UP
+&trans  &kp F11  &kp F12  &kp F13  &kp F14  &kp F15  &trans            &trans          &trans  &trans  &trans  &trans  &trans  &trans
                           &trans   &trans   &trans                                     &trans  &trans  &trans
             >;
         };
