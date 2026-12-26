@@ -7,7 +7,7 @@ layers:
   - E
   - R
   - T
-  - {t: GTAV, h: toggle}
+  - $$mdi:volume-high$$
   - Y
   - U
   - I
@@ -20,14 +20,14 @@ layers:
   - D
   - F
   - G
-  - {t: onlyKp, h: toggle}
+  - PREVIOUS
   - {t: MAIN, h: toggle}
-  - {t: Set, h: toggle}
+  - $$mdi:skip-next$$
   - H
   - J
   - K
   - L
-  - {t: '$$mdi:transfer$$', type: trans}
+  - F19
   - {t: '$$mdi:keyboard-return$$', type: enter}
   - '&td0'
   - Z
@@ -35,20 +35,20 @@ layers:
   - C
   - V
   - B
-  - $$mdi:apple-keyboard-option$$
   - {t: onlyKp, h: toggle}
+  - $$mdi:volume-low$$
   - N
   - M
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
+  - F16
+  - F17
+  - F18
   - $$mdi:apple-keyboard-shift$$
   - {t: '$$mdi:keyboard-esc$$', h: '$$mdi:apple-keyboard-option$$'}
   - $$mdi:keyboard-space$$
   - {t: SYM, h: toggle}
   - LGUI
   - $$mdi:keyboard-space$$
-  - {t: '$$mdi:apple-keyboard-option$$', h: GTAV}
+  - $$mdi:apple-keyboard-option$$
   SYM:
   - {t: '`', s: '~'}
   - {t: '1', s: '!'}
@@ -172,7 +172,7 @@ layers:
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:toggle-switch$$', h: '$$mdi:bluetooth$$', s: '$$mdi:usb$$'}
   - {h: '$$mdi:arrow-down-bold$$', s: '$$mdi:bluetooth-connect$$'}
-  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: GTAV, h: toggle}
   - {t: '$$mdi:transfer$$', type: trans}
   - '&bl BL_DEC'
   - '&bl BL_CYCLE'
@@ -186,9 +186,9 @@ layers:
   - {t: '$$mdi:transfer$$', type: trans}
   - {h: '$$mdi:arrow-up-bold$$', s: '$$mdi:bluetooth-connect$$'}
   - $$mdi:bluetooth-off$$
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: SYM, h: toggle}
+  - {t: Fn, h: toggle}
+  - {t: Set, h: toggle}
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
@@ -244,7 +244,7 @@ layers:
   - $$mdi:apple-keyboard-control$$
   - LEFT WIN
   - $$mdi:keyboard-space$$
-  - {t: '$$mdi:apple-keyboard-control$$', type: held}
+  - $$mdi:apple-keyboard-control$$
   onlyFn:
   - {t: '$$mdi:transfer$$', type: trans}
   - F1
@@ -287,7 +287,7 @@ layers:
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
-  - PG UP
+  - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
