@@ -21,7 +21,7 @@ layers:
   - F
   - G
   - PREVIOUS
-  - {t: MAIN, h: toggle}
+  - PLAY PAUSE
   - $$mdi:skip-next$$
   - H
   - J
@@ -35,7 +35,7 @@ layers:
   - C
   - V
   - B
-  - {t: onlyKp, h: toggle}
+  - {t: MAIN, h: toggle}
   - $$mdi:volume-low$$
   - N
   - M
@@ -45,7 +45,7 @@ layers:
   - $$mdi:apple-keyboard-shift$$
   - {t: '$$mdi:keyboard-esc$$', h: '$$mdi:apple-keyboard-option$$'}
   - $$mdi:keyboard-space$$
-  - {t: SYM, h: toggle}
+  - '&td1'
   - LGUI
   - $$mdi:keyboard-space$$
   - $$mdi:apple-keyboard-option$$
@@ -57,8 +57,8 @@ layers:
   - {t: '4', s: $}
   - {t: '5', s: '%'}
   - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - PRINTSCREEN
+  - SCROLLLOCK
   - {t: '$$mdi:minus-circle-outline$$', type: none}
   - {t: '[', s: '{'}
   - {t: ']', s: '}'}
@@ -197,8 +197,8 @@ layers:
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
   GTAV:
-  - $$mdi:keyboard-tab$$
   - F4
+  - $$mdi:keyboard-tab$$
   - Q
   - W
   - E
@@ -210,8 +210,8 @@ layers:
   - KP 8
   - KP 9
   - {t: '$$mdi:backspace$$', type: backspace}
-  - $$mdi:apple-keyboard-control$$
-  - '&td0'
+  - G
+  - H
   - A
   - S
   - D
@@ -225,8 +225,8 @@ layers:
   - KP 5
   - KP 6
   - {t: '$$mdi:keyboard-return$$', type: enter}
-  - G
-  - H
+  - $$mdi:apple-keyboard-control$$
+  - M
   - Z
   - X
   - C
@@ -241,7 +241,7 @@ layers:
   - $$mdi:apple-keyboard-shift$$
   - {t: '$$mdi:keyboard-esc$$', h: '$$mdi:apple-keyboard-option$$'}
   - $$mdi:keyboard-space$$
-  - $$mdi:apple-keyboard-control$$
+  - $$mdi:apple-keyboard-shift$$
   - LEFT WIN
   - $$mdi:keyboard-space$$
   - $$mdi:apple-keyboard-control$$
@@ -302,7 +302,7 @@ layers:
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
-  - $$mdi:printer-outline$$
+  - Ins
   - PAUSE BREAK
   - KP 7
   - KP 8
