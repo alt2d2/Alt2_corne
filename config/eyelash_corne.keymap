@@ -126,10 +126,10 @@
 
         onlyKp {
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans                    &trans          &kp INSERT  &kp PAUSE_BREAK  &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9  &kp DELETE
-&trans  &trans  &trans  &trans  &trans  &trans            &trans  &trans  &trans  &kp HOME    &kp PG_UP        &kp KP_NUMBER_4  &kp KP_NUMBER_5  &kp KP_NUMBER_6  &kp KP_NUMLOCK
-&trans  &trans  &trans  &trans  &trans  &trans  &trans            &trans          &kp PG_DN   &kp END          &kp KP_N1        &kp KP_NUMBER_2  &kp KP_NUMBER_3  &kp RSHFT
-                        &trans  &trans  &trans                                    &trans      &trans           &kp KP_NUMBER_0
+&trans  &trans  &trans  &trans  &trans  &trans                    &trans          &kp INSERT  &kp KP_NUMLOCK  &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9  &kp DELETE
+&trans  &trans  &trans  &trans  &trans  &trans            &trans  &trans  &trans  &kp HOME    &kp PG_UP       &kp KP_NUMBER_4  &kp KP_NUMBER_5  &kp KP_NUMBER_6  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans            &trans          &kp PG_DN   &kp END         &kp KP_N1        &kp KP_NUMBER_2  &kp KP_NUMBER_3  &kp RSHFT
+                        &trans  &trans  &trans                                    &trans      &trans          &kp KP_NUMBER_0
             >;
         };
     };
