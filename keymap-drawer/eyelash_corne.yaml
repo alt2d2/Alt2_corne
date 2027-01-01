@@ -106,7 +106,7 @@ layers:
   - F4
   - F5
   - {t: '$$mdi:transfer$$', type: trans}
-  - $$mdi:printer-outline$$
+  - Ins
   - PAUSE BREAK
   - KP 7
   - KP 8
