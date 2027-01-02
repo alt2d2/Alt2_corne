@@ -50,7 +50,7 @@ jobs:
           fi
 
   build:
-      env:
+    env:
       ENABLE_CUSTOM_WIDGETS: true
     runs-on: ubuntu-latest
     if: needs.matrix.outputs.has_valid_build_matrix == 'true'
