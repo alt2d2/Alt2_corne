@@ -133,6 +133,13 @@ jobs:
         working-directory: ${{ env.base_dir }}
         run: west update --fetch-opt=--filter=tree:0
 
+      - name: Apply Custom Nice!View Widgets
+        if: env.ENABLE_CUSTOM_WIDGETS == 'true'
+        run: |
+          mkdir -p "${{ env.base_dir }}/zmk/app/boards/shields/nice_view/widgets"
+          cp -R "${GITHUB_WORKSPACE}/custom/nice_view/widgets/." \
+            "${{ env.base_dir }}/zmk/app/boards/shields/nice_view/widgets/"
+
       - name: Check ZMK revision
         working-directory: ${{ env.base_dir }}
         run: |
